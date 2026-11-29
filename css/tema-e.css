@@ -71,7 +71,7 @@ a { text-decoration-color: var(--acc); text-decoration-thickness: 3px; text-unde
 
 .section-title { font-size: clamp(2.2rem, 5vw, 4rem); margin: 0; }
 .section-head { display: flex; justify-content: space-between; align-items: end; border-bottom: 2px solid var(--ink); padding-bottom: 14px; }
-.featured > .section-title, .rubriche > .section-title, .related > .section-title { border-bottom: 2px solid var(--ink); padding-bottom: 14px; }
+.featured > .section-title, .rubriche > .section-title, .related > .section-title, .colonna-articoli > .section-title { border-bottom: 2px solid var(--ink); padding-bottom: 14px; }
 .more { font-size: .8rem; text-decoration: none; padding: 6px 10px; border: 2px solid var(--ink); }
 .more:hover { background: var(--acc); color: var(--on-acc); }
 

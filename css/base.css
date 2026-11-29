@@ -137,6 +137,17 @@ body > main > .rubriche:last-child, body > main > .band-frammenti:last-child { m
 
 /* ---------- Aggiunte del sito ---------- */
 .post-layout.no-toc { grid-template-columns: minmax(0, var(--measure)); }
+/* Sezione con gli ultimi articoli in colonna a destra del testo (campo articoliInColonna) */
+/* numero d'uscita sulle schede: si conta a ritroso dal totale (impostato nella pagina) */
+.grid-posts.a-ritroso .card { counter-increment: c -1; }
+.post-layout.colonne { grid-template-columns: minmax(0, var(--measure)) minmax(280px, 380px); justify-content: space-between; align-items: start; }
+.colonna-articoli .section-title { font-size: clamp(1.5rem, 2.4vw, 2rem); margin-bottom: 0; }
+.colonna-articoli .grid-posts { grid-template-columns: 1fr; gap: 0; margin-top: 0; }
+.colonna-articoli .card h3 { font-size: 1.25rem; }
+@media (max-width: 960px) {
+  .post-layout.colonne { grid-template-columns: 1fr; gap: 48px; }
+  .colonna-articoli .grid-posts { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+}
 .badge-bozza { display: inline-block; background: #c62828; color: #fff; font: 700 .75rem/1 system-ui, sans-serif; letter-spacing: .08em; text-transform: uppercase; padding: 4px 8px; border-radius: 4px; vertical-align: middle; }
 
 /* Galleria (direttiva :::galleria) */
