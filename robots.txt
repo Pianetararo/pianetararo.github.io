@@ -1,3 +1,4 @@
 User-agent: *
-Disallow:
-Sitemap: https://pianetararo.org/sitemap.xml
+Allow: /
+
+Sitemap: https://pianetararo.org/sitemap-index.xml
