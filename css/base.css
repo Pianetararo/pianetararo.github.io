@@ -74,7 +74,7 @@ p { margin: 0 0 1.1em; }
 body > main { flex: 1 0 auto; }
 /* respiro prima del footer, tranne quando la pagina finisce con una fascia a tutta larghezza */
 body > main > :last-child { margin-bottom: clamp(56px, 8vw, 96px); }
-body > main > .rubriche:last-child, body > main > .band-frammenti:last-child { margin-bottom: 0; }
+body > main > .rubriche:last-child, body > main > .band-frammenti:last-child, body > main > .cs-banda:last-child { margin-bottom: 0; }
 /* Immagini nel testo: centrate, mai più larghe del testo né più alte di ~2/3 dello schermo,
    così foto orizzontali, verticali e schermate hanno un ingombro coerente */
 .prose img { display: block; width: auto; max-width: 100%; height: auto; max-height: min(68vh, 560px); object-fit: contain; margin: 1.8em auto; }
@@ -207,3 +207,61 @@ body > main > .rubriche:last-child, body > main > .band-frammenti:last-child { m
    ("BiblioTherapy", "Pubblicazioni") non arriva mai a toccare l'immagine */
 .post-head-testo { container-type: inline-size; min-width: 0; }
 .post-head-lato { column-gap: clamp(40px, 5vw, 80px); }
+
+/* ── Pagina Chi siamo (src/pages/chi-siamo.astro) ─────────────────── */
+.cs-apertura { padding: 88px 0 56px; }
+.cs-kicker { display: block; font-family: var(--font-mono); margin: 0 0 24px; }
+.cs-manifesto { font: 800 clamp(2.3rem, 5.6vw, 4.8rem)/1.04 var(--font-head); letter-spacing: -.045em; margin: 0; max-width: 18ch; }
+.cs-manifesto strong { font-weight: inherit; box-shadow: inset 0 -.16em 0 var(--acc, var(--accent)); }
+
+.cs-racconto { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 72px; align-items: start; padding: 40px 0 24px; border-top: 2px solid var(--ink, var(--text)); }
+.cs-racconto > * { margin-top: 32px; }
+.cs-testo p { font-size: 1.25rem; line-height: 1.6; margin: 0 0 1em; max-width: 40ch; }
+.cs-foto { margin: 0; }
+.cs-foto img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border: 2px solid var(--ink, var(--text)); }
+
+/* tre parole in tessere colorate, leggermente inclinate */
+.cs-parole { padding: 72px 0 96px; }
+.cs-pre { font: 700 .9rem var(--font-mono); text-transform: uppercase; letter-spacing: .12em; margin: 0 0 18px; }
+.cs-parole ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 14px; align-items: flex-end; }
+.cs-parole li { font: 800 clamp(2rem, 6vw, 5rem)/1 var(--font-head); letter-spacing: -.05em; padding: .18em .3em .22em; border: 2px solid var(--ink, var(--text)); }
+.cs-parole li:nth-child(3n + 1) { background: var(--acc, var(--accent)); color: var(--on-acc, inherit); transform: rotate(-2deg); }
+.cs-parole li:nth-child(3n + 2) { background: var(--surface); transform: translateY(-.25em) rotate(1.5deg); }
+.cs-parole li:nth-child(3n) { background: var(--dark, var(--forest)); color: var(--acc, #fff); border-color: var(--dark, var(--forest)); transform: rotate(-1deg); }
+.cs-parole li span { font-size: .5em; color: #fff; vertical-align: middle; }
+
+/* blocchi: titolo a sinistra, testo a destra */
+.cs-blocco { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 72px; padding: 88px 0; }
+.cs-blocco + .cs-blocco { border-top: 2px solid var(--ink, var(--text)); }
+.cs-blocco:last-of-type { padding-bottom: 104px; }
+.cs-h2 { font: 800 clamp(2rem, 4vw, 3.2rem)/1.02 var(--font-head); letter-spacing: -.045em; margin: 0; }
+.cs-corpo > p { font-size: 1.2rem; line-height: 1.6; margin: 0 0 1em; max-width: 46ch; }
+.cs-corpo .cs-grande { font: 700 1.75rem/1.3 var(--font-head); letter-spacing: -.02em; max-width: 30ch; }
+.cs-corpo .cs-grande strong { box-shadow: inset 0 -.3em 0 var(--acc, var(--accent)); }
+.cs-foto-due { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 40px; max-width: 700px; }
+.cs-azioni { list-style: none; counter-reset: a; padding: 0; margin: 36px 0 0; display: grid; grid-template-columns: 1fr 1fr; border: 2px solid var(--ink, var(--text)); }
+.cs-azioni li { counter-increment: a; padding: 24px 26px 30px; font-size: 1.1rem; line-height: 1.55; }
+.cs-azioni li + li { border-left: 2px solid var(--ink, var(--text)); }
+.cs-azioni li::before { content: counter(a, decimal-leading-zero); display: inline-block; font: 700 .8rem var(--font-mono); background: var(--acc, var(--accent)); color: var(--on-acc, inherit); padding: 3px 7px; border: 2px solid var(--ink, var(--text)); margin-bottom: 16px; }
+.cs-azioni strong { display: block; font-size: 1.45rem; letter-spacing: -.02em; margin-bottom: 4px; }
+
+/* banda verde con le persone, in fondo alla pagina */
+.cs-banda { background: var(--dark, var(--forest)); color: #f3f2ee; padding: 40px 0 80px; border-top: 2px solid var(--ink, var(--text)); }
+.cs-membri { list-style: none; padding: 0; margin-block: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.cs-membri li { display: flex; flex-direction: column; padding: 28px 24px 26px; border: 2px solid rgb(255 255 255 / .22); transition: border-color .15s; }
+.cs-membri li:hover { border-color: var(--acc, var(--accent)); }
+.cs-membri .segno { display: block; font: 800 3.6rem/1 var(--font-head); letter-spacing: -.04em; color: var(--acc, var(--accent)); height: 1.05em; }
+.cs-membri h2 { color: var(--acc, var(--accent)); font-size: 1.1rem; letter-spacing: -.02em; margin: 14px 0 .4em; }
+.cs-membri p { margin: 0; white-space: pre-line; line-height: 1.55; color: #d9d8d0; font-size: .88rem; }
+.cs-linkedin { margin-top: auto; padding-top: 16px; align-self: flex-start; font: 700 .78rem var(--font-mono); color: #f3f2ee; text-decoration-color: var(--acc, var(--accent)); }
+.cs-linkedin:hover { color: var(--acc, var(--accent)); }
+
+@media (max-width: 960px) {
+  .cs-racconto, .cs-blocco { grid-template-columns: 1fr; gap: 32px; }
+  .cs-racconto > * + * { margin-top: 0; }
+  .cs-membri { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 600px) {
+  .cs-membri, .cs-azioni { grid-template-columns: 1fr; }
+  .cs-azioni li + li { border-left: 0; border-top: 2px solid var(--ink, var(--text)); }
+}
