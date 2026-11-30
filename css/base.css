@@ -97,8 +97,8 @@ body > main > .rubriche:last-child, body > main > .band-frammenti:last-child, bo
 .box--invito { padding: 1.6em 1.8em; }
 .box--invito h3 { font-size: clamp(1.6rem, 3.2vw, 2.3rem); margin: .2em 0 .45em; color: inherit; }
 .box--invito p a { color: inherit; box-shadow: none; background: none; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
-.box--invito p strong > a { display: inline-block; background: var(--ink, #111); color: #fff; padding: .75em 1.2em; text-decoration: none; font-weight: 700; border: 2px solid var(--ink, #111); transition: background .15s, color .15s; }
-.box--invito p strong > a:hover, .box--invito p strong > a:focus-visible { background: transparent; color: var(--ink, #111); }
+.box--invito p strong > a { display: inline-block; background: var(--dark, #072a09); color: #fff; padding: .75em 1.2em; text-decoration: none; font-weight: 700; border: 2px solid var(--dark, #072a09); transition: background .15s, color .15s; }
+.box--invito p strong > a:hover, .box--invito p strong > a:focus-visible { background: transparent; color: var(--dark, #072a09); }
 
 /* Audio (direttiva ::audio) */
 .audio-block { margin: 2em 0; padding: 1.1em 1.3em; border-radius: var(--radius, 6px); }
