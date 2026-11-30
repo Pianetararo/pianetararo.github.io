@@ -284,9 +284,9 @@ body > main > .rubriche:last-child, body > main > .band-frammenti:last-child, bo
 .sg-manifesto { max-width: 21ch; }
 /* la strada di quadrati gialli, come sul pavimento dello stand */
 .sg-pagina { display: contents; }
-/* separatore "strada gialla" (campo strada: true): sostituisce la riga tra le sezioni bianche */
-.sg-con-strada > :is(.sg-testo, .sg-coppie, .sg-contesto, .sg-facce, .cs-blocco:not(.sg-voci + .cs-blocco)) { position: relative; border-top: 0; }
-.sg-con-strada > :is(.sg-testo, .sg-coppie, .sg-contesto, .sg-facce, .cs-blocco:not(.sg-voci + .cs-blocco))::before { content: ""; position: absolute; left: 0; right: 0; top: -18px; height: 36px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='132' height='36'%3E%3Cg fill='%23ffcb3c' stroke='%23072a09' stroke-width='1.5'%3E%3Crect x='7' y='9' width='18' height='18' transform='rotate(-14 16 18)'/%3E%3Crect x='51' y='6' width='18' height='18' transform='rotate(9 60 15)'/%3E%3Crect x='95' y='11' width='18' height='18' transform='rotate(-5 104 20)'/%3E%3C/g%3E%3C/svg%3E") repeat-x left center; }
+/* separatore "strada gialla" (campo strada: true): uno solo, prima della sezione sul gioco, al posto della riga */
+.sg-con-strada > .sg-strumento { position: relative; border-top: 0; }
+.sg-con-strada > .sg-strumento::before { content: ""; position: absolute; left: 0; right: 0; top: -18px; height: 36px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='132' height='36'%3E%3Cg fill='%23ffcb3c' stroke='%23072a09' stroke-width='1.5'%3E%3Crect x='7' y='9' width='18' height='18' transform='rotate(-14 16 18)'/%3E%3Crect x='51' y='6' width='18' height='18' transform='rotate(9 60 15)'/%3E%3Crect x='95' y='11' width='18' height='18' transform='rotate(-5 104 20)'/%3E%3C/g%3E%3C/svg%3E") repeat-x left center; }
 /* griglia a tre colonne: bordo a sinistra tranne sulla prima colonna, sopra dalla seconda riga */
 .sg-punti { grid-template-columns: repeat(3, 1fr); }
 .sg-punti li:nth-child(n) { border-left: 0; border-top: 0; }
