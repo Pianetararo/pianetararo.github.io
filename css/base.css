@@ -447,3 +447,6 @@ body > main > .rubriche:last-child, body > main > .band-frammenti:last-child, bo
 .meta-nota { font-size: .88rem; color: var(--muted); }
 /* paragrafo breve nella testata delle pagine corte (es. /newsletter/controlla-la-posta/): larghezza come l’introduzione */
 .post-head-nota { max-width: 36rem; }
+/* righe bilanciate: niente parole isolate a fine paragrafo (introduzioni e testate) */
+.post-head .lead, .post-head-nota { text-wrap: pretty; }
+.nowrap { white-space: nowrap; }
