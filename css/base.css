@@ -445,3 +445,5 @@ body > main > .rubriche:last-child, body > main > .band-frammenti:last-child, bo
 .riquadro-newsletter p { margin: 0 0 1em; }
 .riquadro-newsletter .riquadro-newsletter-azioni { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; margin: 0; }
 .meta-nota { font-size: .88rem; color: var(--muted); }
+/* paragrafo breve nella testata delle pagine corte (es. /newsletter/controlla-la-posta/): larghezza come l’introduzione */
+.post-head-nota { max-width: 36rem; }
