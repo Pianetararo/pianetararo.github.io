@@ -450,3 +450,8 @@ body > main > .rubriche:last-child, body > main > .band-frammenti:last-child, bo
 /* righe bilanciate: niente parole isolate a fine paragrafo (introduzioni e testate) */
 .post-head .lead, .post-head-nota { text-wrap: pretty; }
 .nowrap { white-space: nowrap; }
+
+/* ---------- Footer: link ai social con icona (src/components/IconaSocial.astro) ---------- */
+.site-footer .social { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
+.site-footer .social a { display: inline-flex; align-items: center; padding: 2px; }
+.icona-social { width: 1.5em; height: 1.5em; flex: none; }
