@@ -438,3 +438,10 @@ body > main > .rubriche:last-child, body > main > .band-frammenti:last-child, bo
   img, figure, li, blockquote { break-inside: avoid; }
   h2, h3 { break-after: avoid; break-inside: avoid; }
 }
+
+/* ---------- Newsletter: riquadro in fondo ad articoli e puntate (src/components/RiquadroNewsletter.astro) ---------- */
+.riquadro-newsletter { box-sizing: border-box; margin: 56px auto 8px; padding: 24px 28px; border: 2px solid var(--line-strong, var(--text)); background: var(--surface); }
+.riquadro-newsletter h2 { font-size: 1.5rem; margin: .2em 0 .4em; }
+.riquadro-newsletter p { margin: 0 0 1em; }
+.riquadro-newsletter .riquadro-newsletter-azioni { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; margin: 0; }
+.meta-nota { font-size: .88rem; color: var(--muted); }
